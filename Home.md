@@ -28,4 +28,7 @@ Unfortunately, at this time the code does not behave properly. There is an error
 However, the displays do work, and output their assigned values. When tested individually the DRAW_PLAYER, PLAYER_BUST, DEALER_TURN, DRAW_DEALER, and LOSS state all function correctly, as described.
 
 # Conclusion
-This project was very challenging, and although I was not able to properly get it in woking order, I enjoyed my time working on it and I see that with a few alterations I may have been able to get it to work. The Blackjack code is simple and has many bugs to iron out, but I think that with a few simple alterations which I have not yet thought of it would be a great simple game.
+This project was very challenging, and although I was not able to properly get it in working order, I enjoyed my time working on it and I see that with a few alterations I may have been able to get it to work. The Blackjack code is simple and has many bugs to iron out, but I think that with a few simple alterations which I have not yet thought of it would be a great simple game.
+
+# Accreditation
+The files used for this project were originally made from copies of projects assigned for Miami University's Fall 2024 ECE 287 course by Dr. Peter Jamieson. The names of those files are still named as the files they were originally copied from. The pin assignments and names were taken from the previously described code and all credit for those segments is to Dr. Jamieson.
